@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.output/
+.wrangler/
+.expo/
+dist/
+.env*
+*.tsbuildinfo
