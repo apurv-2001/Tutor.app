@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #18382e; font: 1rem/1.5 system-ui, sans-serif; }
+header { border-bottom: 1px solid #ddd; }
+nav, main { max-width: 48rem; margin: auto; padding: 1rem; }
+a { color: inherit; }
+form { display: grid; gap: .5rem; max-width: 30rem; }
+.controls { display: flex; gap: .5rem; }
+input, button { padding: .6rem; font: inherit; }
+input { flex: 1; min-width: 0; }
+button { cursor: pointer; }
+@media (max-width: 30rem) { .controls { flex-direction: column; } }
